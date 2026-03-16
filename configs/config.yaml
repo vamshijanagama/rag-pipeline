@@ -1,0 +1,21 @@
+rag:
+  embedding_model: "text-embedding-ada-002"
+  llm_model: "gpt-4"
+  chunk_size: 512
+  chunk_overlap: 64
+  top_k: 5
+  mmr_lambda: 0.7
+  similarity_threshold: 0.72
+  index_type: "IVF"
+  nlist: 100
+  nprobe: 10
+  batch_size: 256
+
+api:
+  host: "0.0.0.0"
+  port: 8000
+  workers: 4
+
+paths:
+  index: "artifacts/index"
+  logs: "logs/"
